@@ -1,0 +1,18 @@
+### Changelog Entries (REQUIRED)
+
+**When you make code changes**, end your response with a changelog block listing what was added, changed, or fixed:
+
+```
+<!-- CHANGELOG
+- Added feature X to component Y
+- Fixed bug where Z happened
+- Changed behavior of W
+-->
+```
+
+**Rules:**
+- Include this block at the END of any response that modifies code files
+- Each line should be a concise description of a single change
+- Use action verbs: Added, Fixed, Changed, Removed, Updated, Refactored
+- Skip the block for responses that only read/explore code or answer questions
+- The block is parsed by a hook and auto-added to CHANGELOG.csv
